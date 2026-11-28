@@ -5887,6 +5887,7 @@
         "https://senyawaofficial.bandcamp.com/album/alkisah-3?label=3656309700&tab=music",
         "https://sotajazz.bandcamp.com/album/live-in-murmansk",
         "https://sotajazz.bandcamp.com/album/russian-hill-chiropractic",
+        "https://sotajazz.bandcamp.com/album/the-bird-died-long-ago-its-song-is-pre-recorded-and-the-mine-is-you",
         "https://sotajazz.bandcamp.com/album/turboanx"
       ]
     },
@@ -6262,11 +6263,14 @@
         "https://totalblack.bandcamp.com/album/beyond-the-valley-of-the-tapes",
         "https://totalblack.bandcamp.com/album/cadavres-lectroniques",
         "https://totalblack.bandcamp.com/album/death-ace-objectification",
+        "https://totalblack.bandcamp.com/album/directions-for-decomposition",
         "https://totalblack.bandcamp.com/album/earthquake",
         "https://totalblack.bandcamp.com/album/exile",
+        "https://totalblack.bandcamp.com/album/gravel-womb",
         "https://totalblack.bandcamp.com/album/i-dont-get-the-world-i-deserve",
         "https://totalblack.bandcamp.com/album/i-need-speed-urge-to-kill",
         "https://totalblack.bandcamp.com/album/life-industry-death",
+        "https://totalblack.bandcamp.com/album/not-expecting-to-grow-flowers-in-the-desert",
         "https://totalblack.bandcamp.com/album/pqqqu",
         "https://totalblack.bandcamp.com/album/saliva-drip-on-char",
         "https://totalblack.bandcamp.com/album/sickness-in-the-right-gulf-war-syndrome",
@@ -6455,6 +6459,7 @@
         "https://illuminatedpaths.bandcamp.com/album/between-vapor-and-frost",
         "https://illuminatedpaths.bandcamp.com/album/borgar",
         "https://illuminatedpaths.bandcamp.com/album/ch-srfr-x-i-from-the-finite-and-prior-cassette-version",
+        "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
         "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
         "https://illuminatedpaths.bandcamp.com/album/double-live",
         "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
@@ -8491,6 +8496,37 @@
           "url": "https://coldinberlin.bandcamp.com/album/give-me-walls-black-vinyl",
           "title": "Give Me Walls - Black Vinyl",
           "source": "Cold in Berlin"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-28",
+      "pubDate": "Sat, 28 Nov 2026 15:32:07 GMT",
+      "releases": [
+        {
+          "url": "https://sotajazz.bandcamp.com/album/the-bird-died-long-ago-its-song-is-pre-recorded-and-the-mine-is-you",
+          "title": "The Bird Died Long Ago, Its Song Is Pre-Recorded, And The Mine Is You Canários Mortos",
+          "source": "School of the Arts"
+        },
+        {
+          "url": "https://totalblack.bandcamp.com/album/directions-for-decomposition",
+          "title": "Directions For Decomposition Scant",
+          "source": "Total Black"
+        },
+        {
+          "url": "https://totalblack.bandcamp.com/album/not-expecting-to-grow-flowers-in-the-desert",
+          "title": "Not Expecting To Grow Flowers In The Desert Crack Crypt Crucifixion",
+          "source": "Total Black"
+        },
+        {
+          "url": "https://totalblack.bandcamp.com/album/gravel-womb",
+          "title": "Gravel Womb Thought Broadcast",
+          "source": "Total Black"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
+          "title": "Cuntheads & Cocktails Cuntheads & Cocktails",
+          "source": "Illuminated Paths"
         }
       ]
     }
@@ -10731,6 +10767,7 @@
     "https://illuminatedpaths.bandcamp.com/album/between-vapor-and-frost",
     "https://illuminatedpaths.bandcamp.com/album/borgar",
     "https://illuminatedpaths.bandcamp.com/album/ch-srfr-x-i-from-the-finite-and-prior-cassette-version",
+    "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
     "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
     "https://illuminatedpaths.bandcamp.com/album/double-live",
     "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
@@ -12584,6 +12621,7 @@
     "https://somethingswentwrong.bandcamp.com/album/weekends",
     "https://sotajazz.bandcamp.com/album/live-in-murmansk",
     "https://sotajazz.bandcamp.com/album/russian-hill-chiropractic",
+    "https://sotajazz.bandcamp.com/album/the-bird-died-long-ago-its-song-is-pre-recorded-and-the-mine-is-you",
     "https://sotajazz.bandcamp.com/album/turboanx",
     "https://sound-and-company-poshisolation.bandcamp.com/album/first-collection?label=263068548&tab=music",
     "https://soundgrotesca.bandcamp.com/album/beyond-state-power-beyond-state-power-2024",
@@ -12963,11 +13001,14 @@
     "https://totalblack.bandcamp.com/album/beyond-the-valley-of-the-tapes",
     "https://totalblack.bandcamp.com/album/cadavres-lectroniques",
     "https://totalblack.bandcamp.com/album/death-ace-objectification",
+    "https://totalblack.bandcamp.com/album/directions-for-decomposition",
     "https://totalblack.bandcamp.com/album/earthquake",
     "https://totalblack.bandcamp.com/album/exile",
+    "https://totalblack.bandcamp.com/album/gravel-womb",
     "https://totalblack.bandcamp.com/album/i-dont-get-the-world-i-deserve",
     "https://totalblack.bandcamp.com/album/i-need-speed-urge-to-kill",
     "https://totalblack.bandcamp.com/album/life-industry-death",
+    "https://totalblack.bandcamp.com/album/not-expecting-to-grow-flowers-in-the-desert",
     "https://totalblack.bandcamp.com/album/pqqqu",
     "https://totalblack.bandcamp.com/album/saliva-drip-on-char",
     "https://totalblack.bandcamp.com/album/sickness-in-the-right-gulf-war-syndrome",
@@ -13452,6 +13493,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-11-27T16:40:19.062776+00:00",
+  "last_checked": "2026-11-28T15:32:07.821560+00:00",
   "failed_catalogues": []
 }
