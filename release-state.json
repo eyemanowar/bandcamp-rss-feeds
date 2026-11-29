@@ -169,6 +169,7 @@
         "https://popularaffliction.bandcamp.com/album/prettiest-girl-in-the-whole-wide-world",
         "https://popularaffliction.bandcamp.com/album/punkys-peepaw",
         "https://popularaffliction.bandcamp.com/album/rock-n-roll-for-idiots-2",
+        "https://popularaffliction.bandcamp.com/album/s-t-6",
         "https://popularaffliction.bandcamp.com/album/split-4",
         "https://popularaffliction.bandcamp.com/album/to-the-grave"
       ]
@@ -8529,6 +8530,17 @@
           "source": "Illuminated Paths"
         }
       ]
+    },
+    {
+      "day": "2026-11-29",
+      "pubDate": "Sun, 29 Nov 2026 15:33:38 GMT",
+      "releases": [
+        {
+          "url": "https://popularaffliction.bandcamp.com/album/s-t-6",
+          "title": "S/T Deliriant",
+          "source": "Pop Affliction Records"
+        }
+      ]
     }
   ],
   "seen": [
@@ -12029,6 +12041,7 @@
     "https://popularaffliction.bandcamp.com/album/prettiest-girl-in-the-whole-wide-world",
     "https://popularaffliction.bandcamp.com/album/punkys-peepaw",
     "https://popularaffliction.bandcamp.com/album/rock-n-roll-for-idiots-2",
+    "https://popularaffliction.bandcamp.com/album/s-t-6",
     "https://popularaffliction.bandcamp.com/album/split-4",
     "https://popularaffliction.bandcamp.com/album/to-the-grave",
     "https://popularcultureshaman.bandcamp.com/album/2-b3com3z-1",
@@ -13493,6 +13506,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-11-28T15:32:07.821560+00:00",
+  "last_checked": "2026-11-29T15:33:38.685073+00:00",
   "failed_catalogues": []
 }
