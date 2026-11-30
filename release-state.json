@@ -512,6 +512,7 @@
       "releases": [
         "https://staticagemusik.bandcamp.com/album/aus-der-sch-ne-schein",
         "https://staticagemusik.bandcamp.com/album/benzin-treibjagd",
+        "https://staticagemusik.bandcamp.com/album/bergtraum-almenrausch",
         "https://staticagemusik.bandcamp.com/album/campingsex-1914-lp",
         "https://staticagemusik.bandcamp.com/album/cosey-m-ller-irrational-habits",
         "https://staticagemusik.bandcamp.com/album/cosey-mueller-soft-core",
@@ -6089,6 +6090,7 @@
         "https://lockstepnoise.bandcamp.com/album/i-know-what-i-saw?label=1058594804&tab=music",
         "https://motherofgraves.bandcamp.com/album/the-light-that-keeps-us?label=1058594804&tab=music",
         "https://nightofthevampire.bandcamp.com/album/the-enchanting-winds-of-the-dreamweaving-masquerade?label=1058594804&tab=music",
+        "https://obsidiantongue.bandcamp.com/album/axis-of-wonder-and-wrath-ep?label=1058594804&tab=music",
         "https://oneofnine.bandcamp.com/album/dawn-of-the-iron-shadow?label=1058594804&tab=music",
         "https://pallbearer.bandcamp.com/album/foundations-of-burden-2025-redux?label=1058594804&tab=music",
         "https://reekingaura.bandcamp.com/album/on-the-promise-of-the-moon?label=1058594804&tab=music",
@@ -6285,6 +6287,7 @@
       "name": "Northern Electronics",
       "url": "https://northernelectronics.bandcamp.com/music",
       "releases": [
+        "https://northernelectronics.bandcamp.com/album/a-dweller-on-two-planets-or-the-dividing-of-the-way",
         "https://northernelectronics.bandcamp.com/album/area-08",
         "https://northernelectronics.bandcamp.com/album/asmr-for-suicidal-thoughts",
         "https://northernelectronics.bandcamp.com/album/drumlin-loop",
@@ -6295,9 +6298,11 @@
         "https://northernelectronics.bandcamp.com/album/forever-united",
         "https://northernelectronics.bandcamp.com/album/gamma-tag",
         "https://northernelectronics.bandcamp.com/album/in-the-place-of-harmony",
+        "https://northernelectronics.bandcamp.com/album/k-ldens-str-nghet",
         "https://northernelectronics.bandcamp.com/album/respire",
         "https://northernelectronics.bandcamp.com/album/skaeliptom-2",
         "https://northernelectronics.bandcamp.com/album/t",
+        "https://northernelectronics.bandcamp.com/album/the-erosion-patterns",
         "https://northernelectronics.bandcamp.com/album/the-night-has-passed-already",
         "https://northernelectronics.bandcamp.com/album/the-vanity-project",
         "https://northernelectronics.bandcamp.com/album/vaka"
@@ -8539,6 +8544,37 @@
           "url": "https://popularaffliction.bandcamp.com/album/s-t-6",
           "title": "S/T Deliriant",
           "source": "Pop Affliction Records"
+        }
+      ]
+    },
+    {
+      "day": "2026-11-30",
+      "pubDate": "Mon, 30 Nov 2026 19:13:50 GMT",
+      "releases": [
+        {
+          "url": "https://staticagemusik.bandcamp.com/album/bergtraum-almenrausch",
+          "title": "Bergtraum - Almenrausch",
+          "source": "Static Age Musik"
+        },
+        {
+          "url": "https://obsidiantongue.bandcamp.com/album/axis-of-wonder-and-wrath-ep?label=1058594804&tab=music",
+          "title": "Axis of Wonder and Wrath EP OBSIDIAN TONGUE",
+          "source": "Profound Lore Records"
+        },
+        {
+          "url": "https://northernelectronics.bandcamp.com/album/a-dweller-on-two-planets-or-the-dividing-of-the-way",
+          "title": "A Dweller on Two Planets or The Dividing of the Way Råd Kjetil Senza Testa",
+          "source": "Northern Electronics"
+        },
+        {
+          "url": "https://northernelectronics.bandcamp.com/album/k-ldens-str-nghet",
+          "title": "Köldens stränghet SHXCXCHCXSH",
+          "source": "Northern Electronics"
+        },
+        {
+          "url": "https://northernelectronics.bandcamp.com/album/the-erosion-patterns",
+          "title": "The Erosion Patterns Anthony Linell",
+          "source": "Northern Electronics"
         }
       ]
     }
@@ -11710,6 +11746,7 @@
     "https://nopaws.bandcamp.com/album/no-ghosts",
     "https://normal-bias.bandcamp.com/album/kingdom-come?label=3672515860&tab=music",
     "https://noromakina.bandcamp.com/track/oh-sangre?label=2685981971&tab=music",
+    "https://northernelectronics.bandcamp.com/album/a-dweller-on-two-planets-or-the-dividing-of-the-way",
     "https://northernelectronics.bandcamp.com/album/area-08",
     "https://northernelectronics.bandcamp.com/album/asmr-for-suicidal-thoughts",
     "https://northernelectronics.bandcamp.com/album/drumlin-loop",
@@ -11720,9 +11757,11 @@
     "https://northernelectronics.bandcamp.com/album/forever-united",
     "https://northernelectronics.bandcamp.com/album/gamma-tag",
     "https://northernelectronics.bandcamp.com/album/in-the-place-of-harmony",
+    "https://northernelectronics.bandcamp.com/album/k-ldens-str-nghet",
     "https://northernelectronics.bandcamp.com/album/respire",
     "https://northernelectronics.bandcamp.com/album/skaeliptom-2",
     "https://northernelectronics.bandcamp.com/album/t",
+    "https://northernelectronics.bandcamp.com/album/the-erosion-patterns",
     "https://northernelectronics.bandcamp.com/album/the-night-has-passed-already",
     "https://northernelectronics.bandcamp.com/album/the-vanity-project",
     "https://northernelectronics.bandcamp.com/album/vaka",
@@ -11765,6 +11804,7 @@
     "https://nouvellegaze.bandcamp.com/album/the-heart-is-a-prism",
     "https://nouvellegaze.bandcamp.com/album/the-moon-is-beautiful",
     "https://nouvellegaze.bandcamp.com/album/world-free-of-pain-concrete-perfect",
+    "https://obsidiantongue.bandcamp.com/album/axis-of-wonder-and-wrath-ep?label=1058594804&tab=music",
     "https://ohmadonna.bandcamp.com/track/faith?label=2685981971&tab=music",
     "https://ohmadonna.bandcamp.com/track/obsession-nouvelle?label=2685981971&tab=music",
     "https://ohohecstasy.bandcamp.com/album/8trk",
@@ -12697,6 +12737,7 @@
     "https://starsandletters.bandcamp.com/album/whos-going-to-love-me-now",
     "https://staticagemusik.bandcamp.com/album/aus-der-sch-ne-schein",
     "https://staticagemusik.bandcamp.com/album/benzin-treibjagd",
+    "https://staticagemusik.bandcamp.com/album/bergtraum-almenrausch",
     "https://staticagemusik.bandcamp.com/album/campingsex-1914-lp",
     "https://staticagemusik.bandcamp.com/album/cosey-m-ller-irrational-habits",
     "https://staticagemusik.bandcamp.com/album/cosey-mueller-soft-core",
@@ -13506,6 +13547,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-11-29T15:33:38.685073+00:00",
+  "last_checked": "2026-11-30T19:13:50.221673+00:00",
   "failed_catalogues": []
 }
