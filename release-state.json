@@ -1541,6 +1541,7 @@
         "https://conifmyst.bandcamp.com/album/the-cursed-gauntlet-of-lord-mallius",
         "https://conifmyst.bandcamp.com/album/the-cursed-shield-of-lord-mallius",
         "https://conifmyst.bandcamp.com/album/the-warlocks-moon-ii",
+        "https://conifmyst.bandcamp.com/album/the-warlocks-moon-iii",
         "https://conifmyst.bandcamp.com/album/twisted-roots-of-the-imperial-woods",
         "https://conifmyst.bandcamp.com/album/voyage-towards-an-archaic-isle-ii",
         "https://conifmyst.bandcamp.com/album/warriors-of-the-dragonfang-order"
@@ -2172,6 +2173,7 @@
       "releases": [
         "https://ironlungrecords.bandcamp.com/album/adapting-crawling-lungs-300",
         "https://ironlungrecords.bandcamp.com/album/black-phosphorous-dungeon-lungs-306",
+        "https://ironlungrecords.bandcamp.com/album/comply-lungs-327",
         "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
         "https://ironlungrecords.bandcamp.com/album/endeavors-lungs-309",
         "https://ironlungrecords.bandcamp.com/album/feedback-warfare-lungs-315",
@@ -3135,6 +3137,7 @@
       "url": "https://oraculorecords.bandcamp.com/music",
       "releases": [
         "https://oraculorecords.bandcamp.com/album/1000-lamentos-2",
+        "https://oraculorecords.bandcamp.com/album/45-1982-2027",
         "https://oraculorecords.bandcamp.com/album/burning-the-edges",
         "https://oraculorecords.bandcamp.com/album/cap-tulo-iv-la-fiesta-seria-y-nuevas-formas-de-tecnaco",
         "https://oraculorecords.bandcamp.com/album/dans",
@@ -3142,6 +3145,8 @@
         "https://oraculorecords.bandcamp.com/album/ip3071",
         "https://oraculorecords.bandcamp.com/album/liberation",
         "https://oraculorecords.bandcamp.com/album/metaf-sica",
+        "https://oraculorecords.bandcamp.com/album/missvnaries-ov-charity",
+        "https://oraculorecords.bandcamp.com/album/mute-of-malice",
         "https://oraculorecords.bandcamp.com/album/no-more-spectacles",
         "https://oraculorecords.bandcamp.com/album/no-zone",
         "https://oraculorecords.bandcamp.com/album/r-hren",
@@ -5063,6 +5068,7 @@
         "https://diarytheband.bandcamp.com/album/spiral-bound?label=2650748202&tab=music",
         "https://diarytheband.bandcamp.com/album/sundays-shadow?label=2650748202&tab=music",
         "https://diarytheband.bandcamp.com/track/stevie?label=2650748202&tab=music",
+        "https://dlfband.bandcamp.com/album/believe-it-all-the-time?label=2650748202&tab=music",
         "https://dustdustdust.bandcamp.com/album/new-high?label=2650748202&tab=music",
         "https://dustdustdust.bandcamp.com/album/sky-is-falling?label=2650748202&tab=music",
         "https://highnj.bandcamp.com/album/come-back-down?label=2650748202&tab=music",
@@ -6083,6 +6089,7 @@
         "https://artificialbrain.bandcamp.com/album/antillia?label=1058594804&tab=music",
         "https://bellwitch.bandcamp.com/album/stygian-bough-volume-ii?label=1058594804&tab=music",
         "https://dungeonserpentmdm.bandcamp.com/album/lamentations-of-the-shadowkingdoms?label=1058594804&tab=music",
+        "https://embodiedtorment.bandcamp.com/album/upon-bleeding-altars-single?label=1058594804&tab=music",
         "https://evokenofficial.bandcamp.com/album/mendacium?label=1058594804&tab=music",
         "https://godthrymmdoom.bandcamp.com/album/projections?label=1058594804&tab=music",
         "https://gutvoid.bandcamp.com/album/liminal-shrines?label=1058594804&tab=music",
@@ -6469,6 +6476,7 @@
         "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
         "https://illuminatedpaths.bandcamp.com/album/double-live",
         "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
+        "https://illuminatedpaths.bandcamp.com/album/faye-ep",
         "https://illuminatedpaths.bandcamp.com/album/fright-nights-at-universal-studios-orlando-in-1991-vhs-copy",
         "https://illuminatedpaths.bandcamp.com/album/garden-with-dog",
         "https://illuminatedpaths.bandcamp.com/album/k2-18b",
@@ -8577,6 +8585,52 @@
           "source": "Northern Electronics"
         }
       ]
+    },
+    {
+      "day": "2026-12-02",
+      "pubDate": "Wed, 02 Dec 2026 02:30:37 GMT",
+      "releases": [
+        {
+          "url": "https://conifmyst.bandcamp.com/album/the-warlocks-moon-iii",
+          "title": "The Warlock's Moon III Klyvr",
+          "source": "Coniferous Myst"
+        },
+        {
+          "url": "https://ironlungrecords.bandcamp.com/album/comply-lungs-327",
+          "title": "Comply (LUNGS-327) LAUGHTER",
+          "source": "IRON LUNG Records"
+        },
+        {
+          "url": "https://oraculorecords.bandcamp.com/album/mute-of-malice",
+          "title": "Mute of Malice BREATH CTRL.",
+          "source": "Oráculo Records"
+        },
+        {
+          "url": "https://oraculorecords.bandcamp.com/album/45-1982-2027",
+          "title": "\"45\" 1982-2027 LINEAR MOVEMENT",
+          "source": "Oráculo Records"
+        },
+        {
+          "url": "https://oraculorecords.bandcamp.com/album/missvnaries-ov-charity",
+          "title": "Missvnaries Ov Charity MISSVNARIES OV CHARITY",
+          "source": "Oráculo Records"
+        },
+        {
+          "url": "https://dlfband.bandcamp.com/album/believe-it-all-the-time?label=2650748202&tab=music",
+          "title": "Believe It All the Time Dallas Love Field",
+          "source": "Kanine Records"
+        },
+        {
+          "url": "https://embodiedtorment.bandcamp.com/album/upon-bleeding-altars-single?label=1058594804&tab=music",
+          "title": "Upon Bleeding Altars (single) EMBODIED TORMENT",
+          "source": "Profound Lore Records"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/faye-ep",
+          "title": "FAYE EP KLG Klergé",
+          "source": "Illuminated Paths"
+        }
+      ]
     }
   ],
   "seen": [
@@ -9553,6 +9607,7 @@
     "https://conifmyst.bandcamp.com/album/the-cursed-gauntlet-of-lord-mallius",
     "https://conifmyst.bandcamp.com/album/the-cursed-shield-of-lord-mallius",
     "https://conifmyst.bandcamp.com/album/the-warlocks-moon-ii",
+    "https://conifmyst.bandcamp.com/album/the-warlocks-moon-iii",
     "https://conifmyst.bandcamp.com/album/twisted-roots-of-the-imperial-woods",
     "https://conifmyst.bandcamp.com/album/voyage-towards-an-archaic-isle-ii",
     "https://conifmyst.bandcamp.com/album/warriors-of-the-dragonfang-order",
@@ -10060,6 +10115,7 @@
     "https://dkarecords.bandcamp.com/album/infinite-dream-weapon",
     "https://dkarecords.bandcamp.com/album/unit-1",
     "https://dkarecords.bandcamp.com/album/wild-life",
+    "https://dlfband.bandcamp.com/album/believe-it-all-the-time?label=2650748202&tab=music",
     "https://docilebodies.bandcamp.com/album/arc",
     "https://docilebodies.bandcamp.com/album/light-will-come-our-way-2",
     "https://docilebodies.bandcamp.com/album/rest",
@@ -10219,6 +10275,7 @@
     "https://elvisdepressedly.bandcamp.com/album/new-alhambra",
     "https://elvisdepressedly.bandcamp.com/album/save-the-planet-kill-yourself",
     "https://elvisdepressedly.bandcamp.com/album/who-owns-the-graveyard",
+    "https://embodiedtorment.bandcamp.com/album/upon-bleeding-altars-single?label=1058594804&tab=music",
     "https://emmadj.bandcamp.com/album/lay2g?label=3271309192&tab=music",
     "https://emperorx.bandcamp.com/album/pissing-with-the-flashlight-on?label=1917360182&tab=music",
     "https://emperorx.bandcamp.com/album/renee-nicole-nicole-renee?label=1917360182&tab=music",
@@ -10819,6 +10876,7 @@
     "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
     "https://illuminatedpaths.bandcamp.com/album/double-live",
     "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
+    "https://illuminatedpaths.bandcamp.com/album/faye-ep",
     "https://illuminatedpaths.bandcamp.com/album/fright-nights-at-universal-studios-orlando-in-1991-vhs-copy",
     "https://illuminatedpaths.bandcamp.com/album/garden-with-dog",
     "https://illuminatedpaths.bandcamp.com/album/k2-18b",
@@ -10883,6 +10941,7 @@
     "https://ionoffmusic.bandcamp.com/album/single-35",
     "https://ironlungrecords.bandcamp.com/album/adapting-crawling-lungs-300",
     "https://ironlungrecords.bandcamp.com/album/black-phosphorous-dungeon-lungs-306",
+    "https://ironlungrecords.bandcamp.com/album/comply-lungs-327",
     "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
     "https://ironlungrecords.bandcamp.com/album/endeavors-lungs-309",
     "https://ironlungrecords.bandcamp.com/album/feedback-warfare-lungs-315",
@@ -11882,6 +11941,7 @@
     "https://opticnerve.bandcamp.com/album/angel-numbers?label=3339347384&tab=music",
     "https://oracogan.bandcamp.com/album/hard-hearted-woman?label=237579501&tab=music",
     "https://oraculorecords.bandcamp.com/album/1000-lamentos-2",
+    "https://oraculorecords.bandcamp.com/album/45-1982-2027",
     "https://oraculorecords.bandcamp.com/album/burning-the-edges",
     "https://oraculorecords.bandcamp.com/album/cap-tulo-iv-la-fiesta-seria-y-nuevas-formas-de-tecnaco",
     "https://oraculorecords.bandcamp.com/album/dans",
@@ -11889,6 +11949,8 @@
     "https://oraculorecords.bandcamp.com/album/ip3071",
     "https://oraculorecords.bandcamp.com/album/liberation",
     "https://oraculorecords.bandcamp.com/album/metaf-sica",
+    "https://oraculorecords.bandcamp.com/album/missvnaries-ov-charity",
+    "https://oraculorecords.bandcamp.com/album/mute-of-malice",
     "https://oraculorecords.bandcamp.com/album/no-more-spectacles",
     "https://oraculorecords.bandcamp.com/album/no-zone",
     "https://oraculorecords.bandcamp.com/album/r-hren",
@@ -13547,6 +13609,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-11-30T19:13:50.221673+00:00",
+  "last_checked": "2026-12-02T02:30:37.546104+00:00",
   "failed_catalogues": []
 }
