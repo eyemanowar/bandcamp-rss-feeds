@@ -6334,6 +6334,7 @@
         "https://magic-wands.bandcamp.com/album/diamond-rain?label=3261176365&tab=music",
         "https://magic-wands.bandcamp.com/album/guardians?label=3261176365&tab=music",
         "https://marikattman.bandcamp.com/album/its-in-the-losing-you?label=3261176365&tab=music",
+        "https://massminor.bandcamp.com/album/always-honesty?label=3261176365&tab=music",
         "https://massminor.bandcamp.com/album/get-up?label=3261176365&tab=music",
         "https://metropolisrecords.bandcamp.com/album/calm-within-the-storm",
         "https://pigindustries.bandcamp.com/album/dirt-box?label=3261176365&tab=music",
@@ -6481,6 +6482,7 @@
         "https://illuminatedpaths.bandcamp.com/album/garden-with-dog",
         "https://illuminatedpaths.bandcamp.com/album/k2-18b",
         "https://illuminatedpaths.bandcamp.com/album/killed-the-image-the-light-went-out-ep",
+        "https://illuminatedpaths.bandcamp.com/album/laboratory-extracts",
         "https://illuminatedpaths.bandcamp.com/album/new-world-and-walking-zone-distant-planet-ep",
         "https://illuminatedpaths.bandcamp.com/album/prison",
         "https://illuminatedpaths.bandcamp.com/album/promised-land",
@@ -6796,6 +6798,7 @@
         "https://aluminum.bandcamp.com/album/iconoclast-haha?label=3542328873&tab=music",
         "https://billowobservatory.bandcamp.com/album/resina?label=3542328873&tab=music",
         "https://constantsmiles.bandcamp.com/album/moonflowers?label=3542328873&tab=music",
+        "https://enattendantana.bandcamp.com/album/glitch-out?label=3542328873&tab=music",
         "https://ganser.bandcamp.com/album/animal-hospital-deluxe-edition?label=3542328873&tab=music",
         "https://ganser.bandcamp.com/album/animal-hospital?label=3542328873&tab=music",
         "https://ganser.bandcamp.com/track/futuretripping?label=3542328873&tab=music",
@@ -8631,6 +8634,27 @@
           "source": "Illuminated Paths"
         }
       ]
+    },
+    {
+      "day": "2026-12-03",
+      "pubDate": "Thu, 03 Dec 2026 07:21:49 GMT",
+      "releases": [
+        {
+          "url": "https://massminor.bandcamp.com/album/always-honesty?label=3261176365&tab=music",
+          "title": "Always Honesty Mass Minor",
+          "source": "Metropolis Records"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/laboratory-extracts",
+          "title": "Laboratory Extracts Dr. Igor Amokian",
+          "source": "Illuminated Paths"
+        },
+        {
+          "url": "https://enattendantana.bandcamp.com/album/glitch-out?label=3542328873&tab=music",
+          "title": "Glitch Out En Attendant Ana",
+          "source": "Felte Records"
+        }
+      ]
     }
   ],
   "seen": [
@@ -10280,6 +10304,7 @@
     "https://emperorx.bandcamp.com/album/pissing-with-the-flashlight-on?label=1917360182&tab=music",
     "https://emperorx.bandcamp.com/album/renee-nicole-nicole-renee?label=1917360182&tab=music",
     "https://emperorx.bandcamp.com/album/unified-field?label=1917360182&tab=music",
+    "https://enattendantana.bandcamp.com/album/glitch-out?label=3542328873&tab=music",
     "https://epicureanescapism.bandcamp.com/album/abomination-of-desolation",
     "https://epicureanescapism.bandcamp.com/album/all-my-sins-remembered-ii-the-sonic-worlds-of-john-murphy",
     "https://epicureanescapism.bandcamp.com/album/golden-temple-lp",
@@ -10881,6 +10906,7 @@
     "https://illuminatedpaths.bandcamp.com/album/garden-with-dog",
     "https://illuminatedpaths.bandcamp.com/album/k2-18b",
     "https://illuminatedpaths.bandcamp.com/album/killed-the-image-the-light-went-out-ep",
+    "https://illuminatedpaths.bandcamp.com/album/laboratory-extracts",
     "https://illuminatedpaths.bandcamp.com/album/new-world-and-walking-zone-distant-planet-ep",
     "https://illuminatedpaths.bandcamp.com/album/prison",
     "https://illuminatedpaths.bandcamp.com/album/promised-land",
@@ -11423,6 +11449,7 @@
     "https://massmediarecords.bandcamp.com/album/saudade",
     "https://massmediarecords.bandcamp.com/album/the-gallows",
     "https://massmediarecords.bandcamp.com/album/wrong-place-wrong-time-12",
+    "https://massminor.bandcamp.com/album/always-honesty?label=3261176365&tab=music",
     "https://massminor.bandcamp.com/album/get-up?label=3261176365&tab=music",
     "https://matchingoutfitsmusic.bandcamp.com/album/mini-moon?label=1917360182&tab=music",
     "https://materialabel.bandcamp.com/album/bed-of-sex-pit-of-tar",
@@ -13609,6 +13636,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-12-02T02:30:37.546104+00:00",
+  "last_checked": "2026-12-03T07:21:49.256446+00:00",
   "failed_catalogues": []
 }
