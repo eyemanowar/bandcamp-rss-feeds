@@ -783,6 +783,7 @@
         "https://flennen.bandcamp.com/album/s-t-2",
         "https://flennen.bandcamp.com/album/s-t-4",
         "https://flennen.bandcamp.com/album/s-t-5",
+        "https://flennen.bandcamp.com/album/s-t-6",
         "https://flennen.bandcamp.com/album/the-life-of-duane-tubbs-sung-by-duane-tubbs",
         "https://flennen.bandcamp.com/album/uwaga",
         "https://flennen.bandcamp.com/album/vol-ii"
@@ -1695,6 +1696,7 @@
         "https://deejaymetamodern.bandcamp.com/album/diydiawyc?label=2085138591&tab=music",
         "https://former-lux.bandcamp.com/album/peace-offerings-of-summer?label=2085138591&tab=music",
         "https://harry5g.bandcamp.com/album/harry5g?label=2085138591&tab=music",
+        "https://jeansandlifestyle.bandcamp.com/album/erm-campfire-blues-guitar-live-2026?label=2085138591&tab=music",
         "https://newhorror.bandcamp.com/track/undeserving-friend-2?label=2085138591&tab=music",
         "https://plastic-ine.bandcamp.com/album/deadpan?label=2085138591&tab=music",
         "https://real-terms.bandcamp.com/album/agent?label=2085138591&tab=music",
@@ -1733,6 +1735,7 @@
         "https://futuresuck.bandcamp.com/album/simulation?label=2926322866&tab=music",
         "https://futuresuck.bandcamp.com/track/hell-for-leather-2?label=2926322866&tab=music",
         "https://imperialleatherband.bandcamp.com/album/imperial-leather-2?label=2926322866&tab=music",
+        "https://iudmusic.bandcamp.com/track/pocket-dial-whoopsie?label=2926322866&tab=music",
         "https://rackoffrecords.bandcamp.com/album/no-excuses-a-live-tape-in-honour-of-nathan-ashworth",
         "https://shovemc.bandcamp.com/album/agency?label=2926322866&tab=music",
         "https://shovemc.bandcamp.com/album/shove-2?label=2926322866&tab=music",
@@ -4180,6 +4183,7 @@
       "releases": [
         "https://detritirecords.bandcamp.com/album/ascending-guanto-nero",
         "https://detritirecords.bandcamp.com/album/ascending-istintiva-bellezza",
+        "https://detritirecords.bandcamp.com/album/blokkontroll-snizu-vniz",
         "https://detritirecords.bandcamp.com/album/blokkontroll-veshestvo-otkaza",
         "https://detritirecords.bandcamp.com/album/bramy-przes-d-zwyci-ony",
         "https://detritirecords.bandcamp.com/album/cold-contrast-the-stranger",
@@ -4190,6 +4194,7 @@
         "https://detritirecords.bandcamp.com/album/e2871-kt2374",
         "https://detritirecords.bandcamp.com/album/erik-eviston-all-you-are",
         "https://detritirecords.bandcamp.com/album/fashion-cult-into-seamless-lies",
+        "https://detritirecords.bandcamp.com/album/gorgyra-the-fog-hides-all",
         "https://detritirecords.bandcamp.com/album/halfmachine-transmission",
         "https://detritirecords.bandcamp.com/album/in-atlas-hyperreal",
         "https://detritirecords.bandcamp.com/album/laura-krieg-cre-puscule",
@@ -4197,6 +4202,8 @@
         "https://detritirecords.bandcamp.com/album/obsexed-night-reverbs",
         "https://detritirecords.bandcamp.com/album/parole-e-azioni-fais-confiance-au-soldat-allemand-12",
         "https://detritirecords.bandcamp.com/album/parole-e-azioni-guarda-come-balla",
+        "https://detritirecords.bandcamp.com/album/pawel-gornik-tiny-bedrooms-little-gatherings",
+        "https://detritirecords.bandcamp.com/album/synthetic-destiny-modern-slave",
         "https://detritirecords.bandcamp.com/album/the-serfs-sounds-of-serfdom",
         "https://detritirecords.bandcamp.com/album/valisia-odell-shadow-of-a-dream"
       ]
@@ -4999,6 +5006,7 @@
         "https://oracogan.bandcamp.com/album/hard-hearted-woman?label=237579501&tab=music",
         "https://sacredbonesrecords.bandcamp.com/album/werwulf-original-motion-picture-soundtrack",
         "https://sacredbonesrecords.bandcamp.com/album/wynter-waxeth-cold-moone",
+        "https://sextile.bandcamp.com/track/kids-femtanyl-remix?label=237579501&tab=music",
         "https://sextile.bandcamp.com/track/women-respond-to-bass-schwefelgelb-remix?label=237579501&tab=music",
         "https://spellling.bandcamp.com/album/ammunition-featuring-jean-dawson?label=237579501&tab=music",
         "https://spikefuck.bandcamp.com/album/evidence?label=237579501&tab=music"
@@ -5448,6 +5456,7 @@
         "https://clandestinerecords.bandcamp.com/album/fuck-you",
         "https://clandestinerecords.bandcamp.com/album/hour-ov-satanic-power-mega-mix",
         "https://clandestinerecords.bandcamp.com/album/hypervigilance",
+        "https://clandestinerecords.bandcamp.com/album/kali-yuga-noiseinvocation",
         "https://clandestinerecords.bandcamp.com/album/kassetek-001",
         "https://clandestinerecords.bandcamp.com/album/mega-bass-2",
         "https://clandestinerecords.bandcamp.com/album/misanthropic-nihilist-front",
@@ -5834,6 +5843,7 @@
         "https://burial.bandcamp.com/album/phoneglow-eyes-go-blank",
         "https://burial.bandcamp.com/album/rodent",
         "https://burial.bandcamp.com/album/shock-power-of-love-ep",
+        "https://burial.bandcamp.com/album/shy-occult",
         "https://burial.bandcamp.com/album/street-halo",
         "https://burial.bandcamp.com/album/streetlands",
         "https://burial.bandcamp.com/album/subtemple",
@@ -5849,6 +5859,7 @@
       "url": "https://hyperdub.bandcamp.com/music",
       "releases": [
         "https://burial.bandcamp.com/album/comafields-imaginary-festival?label=1096119241&tab=music",
+        "https://burial.bandcamp.com/album/shy-occult?label=1096119241&tab=music",
         "https://dancefountain.bandcamp.com/album/im-watching?label=1096119241&tab=music",
         "https://djharam.bandcamp.com/album/beside-myself?label=1096119241&tab=music",
         "https://djmanny1.bandcamp.com/album/feature-presentation?label=1096119241&tab=music",
@@ -6474,6 +6485,7 @@
         "https://illuminatedpaths.bandcamp.com/album/borgar",
         "https://illuminatedpaths.bandcamp.com/album/ch-srfr-x-i-from-the-finite-and-prior-cassette-version",
         "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
+        "https://illuminatedpaths.bandcamp.com/album/d3adw31ght",
         "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
         "https://illuminatedpaths.bandcamp.com/album/double-live",
         "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
@@ -8655,6 +8667,72 @@
           "source": "Felte Records"
         }
       ]
+    },
+    {
+      "day": "2026-12-04",
+      "pubDate": "Fri, 04 Dec 2026 07:09:35 GMT",
+      "releases": [
+        {
+          "url": "https://flennen.bandcamp.com/album/s-t-6",
+          "title": "S/T Lackfabrik",
+          "source": "Flennen"
+        },
+        {
+          "url": "https://jeansandlifestyle.bandcamp.com/album/erm-campfire-blues-guitar-live-2026?label=2085138591&tab=music",
+          "title": "ERM / Campfire Blues Guitar (Live) 2026 Jeans & Lifestyle",
+          "source": "soft verse"
+        },
+        {
+          "url": "https://iudmusic.bandcamp.com/track/pocket-dial-whoopsie?label=2926322866&tab=music",
+          "title": "Pocket Dial (whoopsie!) IUD",
+          "source": "Rack Off Records"
+        },
+        {
+          "url": "https://detritirecords.bandcamp.com/album/gorgyra-the-fog-hides-all",
+          "title": "Gorgyra - The Fog Hides All",
+          "source": "Detriti Records"
+        },
+        {
+          "url": "https://detritirecords.bandcamp.com/album/pawel-gornik-tiny-bedrooms-little-gatherings",
+          "title": "Pawel Gornik - tiny bedrooms, little gatherings",
+          "source": "Detriti Records"
+        },
+        {
+          "url": "https://detritirecords.bandcamp.com/album/blokkontroll-snizu-vniz",
+          "title": "Blokkontroll - Snizu Vniz",
+          "source": "Detriti Records"
+        },
+        {
+          "url": "https://detritirecords.bandcamp.com/album/synthetic-destiny-modern-slave",
+          "title": "Synthetic Destiny - Modern Slave",
+          "source": "Detriti Records"
+        },
+        {
+          "url": "https://sextile.bandcamp.com/track/kids-femtanyl-remix?label=237579501&tab=music",
+          "title": "Kids (femtanyl remix) Sextile",
+          "source": "Sacred Bones Records"
+        },
+        {
+          "url": "https://clandestinerecords.bandcamp.com/album/kali-yuga-noiseinvocation",
+          "title": "KALI YUGA - NOISEINVOCATION KALI YUGA VARIOUS",
+          "source": "Clan Destine Records"
+        },
+        {
+          "url": "https://burial.bandcamp.com/album/shy-occult",
+          "title": "Shy Occult",
+          "source": "Burial"
+        },
+        {
+          "url": "https://burial.bandcamp.com/album/shy-occult?label=1096119241&tab=music",
+          "title": "Shy Occult Burial",
+          "source": "Hyperdub"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/d3adw31ght",
+          "title": "d3adw31ght ros3fromth3d3ad",
+          "source": "Illuminated Paths"
+        }
+      ]
     }
   ],
   "seen": [
@@ -9378,6 +9456,8 @@
     "https://burial.bandcamp.com/album/phoneglow-eyes-go-blank",
     "https://burial.bandcamp.com/album/rodent",
     "https://burial.bandcamp.com/album/shock-power-of-love-ep",
+    "https://burial.bandcamp.com/album/shy-occult",
+    "https://burial.bandcamp.com/album/shy-occult?label=1096119241&tab=music",
     "https://burial.bandcamp.com/album/street-halo",
     "https://burial.bandcamp.com/album/streetlands",
     "https://burial.bandcamp.com/album/subtemple",
@@ -9565,6 +9645,7 @@
     "https://clandestinerecords.bandcamp.com/album/fuck-you",
     "https://clandestinerecords.bandcamp.com/album/hour-ov-satanic-power-mega-mix",
     "https://clandestinerecords.bandcamp.com/album/hypervigilance",
+    "https://clandestinerecords.bandcamp.com/album/kali-yuga-noiseinvocation",
     "https://clandestinerecords.bandcamp.com/album/kassetek-001",
     "https://clandestinerecords.bandcamp.com/album/mega-bass-2",
     "https://clandestinerecords.bandcamp.com/album/misanthropic-nihilist-front",
@@ -9974,6 +10055,7 @@
     "https://destructionrace.bandcamp.com/album/unify-system",
     "https://detritirecords.bandcamp.com/album/ascending-guanto-nero",
     "https://detritirecords.bandcamp.com/album/ascending-istintiva-bellezza",
+    "https://detritirecords.bandcamp.com/album/blokkontroll-snizu-vniz",
     "https://detritirecords.bandcamp.com/album/blokkontroll-veshestvo-otkaza",
     "https://detritirecords.bandcamp.com/album/bramy-przes-d-zwyci-ony",
     "https://detritirecords.bandcamp.com/album/cold-contrast-the-stranger",
@@ -9984,6 +10066,7 @@
     "https://detritirecords.bandcamp.com/album/e2871-kt2374",
     "https://detritirecords.bandcamp.com/album/erik-eviston-all-you-are",
     "https://detritirecords.bandcamp.com/album/fashion-cult-into-seamless-lies",
+    "https://detritirecords.bandcamp.com/album/gorgyra-the-fog-hides-all",
     "https://detritirecords.bandcamp.com/album/halfmachine-transmission",
     "https://detritirecords.bandcamp.com/album/in-atlas-hyperreal",
     "https://detritirecords.bandcamp.com/album/laura-krieg-cre-puscule",
@@ -9991,6 +10074,8 @@
     "https://detritirecords.bandcamp.com/album/obsexed-night-reverbs",
     "https://detritirecords.bandcamp.com/album/parole-e-azioni-fais-confiance-au-soldat-allemand-12",
     "https://detritirecords.bandcamp.com/album/parole-e-azioni-guarda-come-balla",
+    "https://detritirecords.bandcamp.com/album/pawel-gornik-tiny-bedrooms-little-gatherings",
+    "https://detritirecords.bandcamp.com/album/synthetic-destiny-modern-slave",
     "https://detritirecords.bandcamp.com/album/the-serfs-sounds-of-serfdom",
     "https://detritirecords.bandcamp.com/album/valisia-odell-shadow-of-a-dream",
     "https://diagonaledesyeux.bandcamp.com/album/madeleine?label=991258930&tab=music",
@@ -10413,6 +10498,7 @@
     "https://flennen.bandcamp.com/album/s-t-2",
     "https://flennen.bandcamp.com/album/s-t-4",
     "https://flennen.bandcamp.com/album/s-t-5",
+    "https://flennen.bandcamp.com/album/s-t-6",
     "https://flennen.bandcamp.com/album/the-life-of-duane-tubbs-sung-by-duane-tubbs",
     "https://flennen.bandcamp.com/album/uwaga",
     "https://flennen.bandcamp.com/album/vol-ii",
@@ -10898,6 +10984,7 @@
     "https://illuminatedpaths.bandcamp.com/album/borgar",
     "https://illuminatedpaths.bandcamp.com/album/ch-srfr-x-i-from-the-finite-and-prior-cassette-version",
     "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
+    "https://illuminatedpaths.bandcamp.com/album/d3adw31ght",
     "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
     "https://illuminatedpaths.bandcamp.com/album/double-live",
     "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
@@ -11001,6 +11088,7 @@
     "https://itsyourunhappybirthday.bandcamp.com/album/sirup",
     "https://itsyourunhappybirthday.bandcamp.com/album/stella-loops",
     "https://itsyourunhappybirthday.bandcamp.com/album/stella-loops-remixes",
+    "https://iudmusic.bandcamp.com/track/pocket-dial-whoopsie?label=2926322866&tab=music",
     "https://ivanzoloto.bandcamp.com/album/black-album?label=3656309700&tab=music",
     "https://ivanzoloto.bandcamp.com/album/pleasure-prison?label=3656309700&tab=music",
     "https://ivy-band.bandcamp.com/album/traces-of-you?label=1917360182&tab=music",
@@ -11032,6 +11120,7 @@
     "https://janushoved.bandcamp.com/album/tvillingeseglet",
     "https://janushoved.bandcamp.com/album/wind-dancer",
     "https://janushoved.bandcamp.com/album/wreaths-of-life",
+    "https://jeansandlifestyle.bandcamp.com/album/erm-campfire-blues-guitar-live-2026?label=2085138591&tab=music",
     "https://jellybelly.bandcamp.com/album/a-gorgeous-day-to-remember-e-p",
     "https://jellybelly.bandcamp.com/album/intro-ep",
     "https://jellybelly.bandcamp.com/track/cahaya-hilang-remixes-by-dj-agung-chronic",
@@ -12564,6 +12653,7 @@
     "https://severalminorpromises.bandcamp.com/album/vox-nadir",
     "https://sexfacesdc.bandcamp.com/album/sexfaces-bad-vibes-ost-lp?label=1926405499&tab=music",
     "https://sexpark.bandcamp.com/album/interlude?label=2881865411&tab=music",
+    "https://sextile.bandcamp.com/track/kids-femtanyl-remix?label=237579501&tab=music",
     "https://sextile.bandcamp.com/track/women-respond-to-bass-schwefelgelb-remix?label=237579501&tab=music",
     "https://shadowhouse.bandcamp.com/album/a-year-today-tonight",
     "https://shadowhouse.bandcamp.com/album/conformity-fall-down",
@@ -13636,6 +13726,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-12-03T07:21:49.256446+00:00",
+  "last_checked": "2026-12-04T07:09:35.478044+00:00",
   "failed_catalogues": []
 }
