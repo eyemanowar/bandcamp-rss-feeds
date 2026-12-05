@@ -537,6 +537,7 @@
         "https://emperorx.bandcamp.com/album/renee-nicole-nicole-renee?label=1917360182&tab=music",
         "https://emperorx.bandcamp.com/album/unified-field?label=1917360182&tab=music",
         "https://glennmorrowscryforhelp.bandcamp.com/album/our-final-album-vol-1?label=1917360182&tab=music",
+        "https://glennmorrowscryforhelp.bandcamp.com/album/sweater-weather-chris-stamey-mix?label=1917360182&tab=music",
         "https://ivy-band.bandcamp.com/album/traces-of-you?label=1917360182&tab=music",
         "https://lavedamusic.bandcamp.com/album/love-darla?label=1917360182&tab=music",
         "https://matchingoutfitsmusic.bandcamp.com/album/mini-moon?label=1917360182&tab=music",
@@ -1433,10 +1434,13 @@
         "https://x-img.bandcamp.com/album/bautismo-de-fuego",
         "https://x-img.bandcamp.com/album/cold-hearts",
         "https://x-img.bandcamp.com/album/dysfunctionalism-2",
+        "https://x-img.bandcamp.com/album/freedom-in-ashes",
         "https://x-img.bandcamp.com/album/friction-code",
         "https://x-img.bandcamp.com/album/god-divorces",
         "https://x-img.bandcamp.com/album/injektion-site",
         "https://x-img.bandcamp.com/album/la-bestia",
+        "https://x-img.bandcamp.com/album/la-bestia-2",
+        "https://x-img.bandcamp.com/album/la-bestia-single",
         "https://x-img.bandcamp.com/album/midnight-zone",
         "https://x-img.bandcamp.com/album/netherworld-glow",
         "https://x-img.bandcamp.com/album/rules-of-engagement",
@@ -1501,11 +1505,13 @@
       "name": "Eisenfell",
       "url": "https://eisenfell.bandcamp.com/music",
       "releases": [
+        "https://eisenfell.bandcamp.com/album/awaiting-the-chaos",
         "https://eisenfell.bandcamp.com/album/black-magikk-playaz-demo-97",
         "https://eisenfell.bandcamp.com/album/collection-00",
         "https://eisenfell.bandcamp.com/album/die-freiheit-naht",
         "https://eisenfell.bandcamp.com/album/eisenfell-sampler-mmxxiv",
         "https://eisenfell.bandcamp.com/album/electromagnetic-blood",
+        "https://eisenfell.bandcamp.com/album/hexenjagd",
         "https://eisenfell.bandcamp.com/album/hexenteich-remastered",
         "https://eisenfell.bandcamp.com/album/mortem",
         "https://eisenfell.bandcamp.com/album/north-rhine-live-mmxxiv-session",
@@ -1535,7 +1541,9 @@
         "https://conifmyst.bandcamp.com/album/knightly-servants-of-sorcery",
         "https://conifmyst.bandcamp.com/album/pride-faith",
         "https://conifmyst.bandcamp.com/album/scales-within-the-skies-of-craal",
+        "https://conifmyst.bandcamp.com/album/shire-songs-iv",
         "https://conifmyst.bandcamp.com/album/spalted-tapestry",
+        "https://conifmyst.bandcamp.com/album/stethacanthian-majesty",
         "https://conifmyst.bandcamp.com/album/summoning-dragonic-gods-of-old",
         "https://conifmyst.bandcamp.com/album/tales-of-lost-cosmic-fantasy",
         "https://conifmyst.bandcamp.com/album/tales-of-the-gleaming-evergreen",
@@ -1817,8 +1825,10 @@
       "url": "https://drunkensailorrecords.bandcamp.com/music",
       "releases": [
         "https://drunkensailorrecords.bandcamp.com/album/2025-sampler",
+        "https://drunkensailorrecords.bandcamp.com/album/2026-sampler",
         "https://drunkensailorrecords.bandcamp.com/album/at-work-lp",
         "https://drunkensailorrecords.bandcamp.com/album/dark-thoughts-lp",
+        "https://drunkensailorrecords.bandcamp.com/album/fire-on-command-lp",
         "https://drunkensailorrecords.bandcamp.com/album/four-hombres-lp",
         "https://drunkensailorrecords.bandcamp.com/album/highway-to-the-end-lp",
         "https://drunkensailorrecords.bandcamp.com/album/hot-liqs-revenge-lp",
@@ -1891,6 +1901,7 @@
         "https://iamnoone1.bandcamp.com/album/gloomy-days?label=2685981971&tab=music",
         "https://iamtheshadow.bandcamp.com/album/all-our-demons-beyond?label=2685981971&tab=music",
         "https://iamtheshadow.bandcamp.com/track/bending-time?label=2685981971&tab=music",
+        "https://kaltenacht.bandcamp.com/track/the-fall-of-desire-feat-night-in-athens?label=2685981971&tab=music",
         "https://markemoon1.bandcamp.com/album/throw-the-bones?label=2685981971&tab=music",
         "https://memoryindex.bandcamp.com/track/confess-antipole-remix?label=2685981971&tab=music",
         "https://memoryindex.bandcamp.com/track/confess?label=2685981971&tab=music",
@@ -3202,6 +3213,7 @@
         "https://janushoved.bandcamp.com/album/sm-natlige-h-ndelser-f-rste-del",
         "https://janushoved.bandcamp.com/album/the-capricorn-collection-pt-1",
         "https://janushoved.bandcamp.com/album/the-capricorn-collection-pt-2",
+        "https://janushoved.bandcamp.com/album/the-great-square-has-no-corners",
         "https://janushoved.bandcamp.com/album/to-kroppe-af-samme-knogle-samme-s-d-samme-hjerte",
         "https://janushoved.bandcamp.com/album/tvillingeseglet",
         "https://janushoved.bandcamp.com/album/wind-dancer",
@@ -4216,6 +4228,7 @@
         "https://audiovisualsatmosphere.bandcamp.com/album/aluxes",
         "https://audiovisualsatmosphere.bandcamp.com/album/an-encounter",
         "https://audiovisualsatmosphere.bandcamp.com/album/au-loin-la-c-te",
+        "https://audiovisualsatmosphere.bandcamp.com/album/aura-e-ambiance",
         "https://audiovisualsatmosphere.bandcamp.com/album/beach-architecture",
         "https://audiovisualsatmosphere.bandcamp.com/album/bronzed-prescience",
         "https://audiovisualsatmosphere.bandcamp.com/album/descender",
@@ -4575,6 +4588,7 @@
       "releases": [
         "https://opaltapes.bandcamp.com/album/7-modes-for-a-revolution",
         "https://opaltapes.bandcamp.com/album/basic-inventory",
+        "https://opaltapes.bandcamp.com/album/boolean-harvest",
         "https://opaltapes.bandcamp.com/album/emanations",
         "https://opaltapes.bandcamp.com/album/hell-is-for-others",
         "https://opaltapes.bandcamp.com/album/how-to-remix-the-radiance-of-revelations",
@@ -6495,6 +6509,7 @@
         "https://illuminatedpaths.bandcamp.com/album/k2-18b",
         "https://illuminatedpaths.bandcamp.com/album/killed-the-image-the-light-went-out-ep",
         "https://illuminatedpaths.bandcamp.com/album/laboratory-extracts",
+        "https://illuminatedpaths.bandcamp.com/album/monochrome-millenium",
         "https://illuminatedpaths.bandcamp.com/album/new-world-and-walking-zone-distant-planet-ep",
         "https://illuminatedpaths.bandcamp.com/album/prison",
         "https://illuminatedpaths.bandcamp.com/album/promised-land",
@@ -7592,6 +7607,28 @@
       "name": "RIPS",
       "url": "https://ripss.bandcamp.com/music",
       "releases": []
+    },
+    "2382771602": {
+      "name": "Into Endless Chaos Records",
+      "url": "https://intoendlesschaosrecords.bandcamp.com/music",
+      "releases": [
+        "https://ara-iec.bandcamp.com/album/hohe-tannen?label=2382771602&tab=music",
+        "https://bachtndevullemoane-iec.bandcamp.com/album/verdwazing-der-dwazen?label=2382771602&tab=music",
+        "https://blodzallog-iec.bandcamp.com/album/death-of-light-and-the-flame-of-death?label=2382771602&tab=music",
+        "https://calvaryveinslikevines-iec.bandcamp.com/album/split?label=2382771602&tab=music",
+        "https://evilwarriors-iec.bandcamp.com/album/expressions-of-endless-dreams?label=2382771602&tab=music",
+        "https://evilwarriors-iec.bandcamp.com/album/s-t?label=2382771602&tab=music",
+        "https://fieldsofagony-iec.bandcamp.com/album/s-t?label=2382771602&tab=music",
+        "https://gvozdenanychta-iec.bandcamp.com/album/obscure-convoy?label=2382771602&tab=music",
+        "https://gvozdenanychta-iec.bandcamp.com/album/tuxedo-bay?label=2382771602&tab=music",
+        "https://hailconjurer-iec.bandcamp.com/album/abyss-ekstasis?label=2382771602&tab=music",
+        "https://hssligopresija-iec.bandcamp.com/album/kali-yuga-aural-terror?label=2382771602&tab=music",
+        "https://niht-iec.bandcamp.com/album/nyx?label=2382771602&tab=music",
+        "https://obsoleteman-iec.bandcamp.com/album/embittered-detaching-and-stuck?label=2382771602&tab=music",
+        "https://otras-iec.bandcamp.com/album/na-kr-dlach-morovida?label=2382771602&tab=music",
+        "https://toorvond-iec.bandcamp.com/album/horizon?label=2382771602&tab=music",
+        "https://tschechenschweine-iec.bandcamp.com/album/bahratal-otras-chevallier-skrog-pakoste?label=2382771602&tab=music"
+      ]
     }
   },
   "digests": [
@@ -8733,6 +8770,87 @@
           "source": "Illuminated Paths"
         }
       ]
+    },
+    {
+      "day": "2026-12-05",
+      "pubDate": "Sat, 05 Dec 2026 15:38:41 GMT",
+      "releases": [
+        {
+          "url": "https://glennmorrowscryforhelp.bandcamp.com/album/sweater-weather-chris-stamey-mix?label=1917360182&tab=music",
+          "title": "Sweater Weather [Chris Stamey Mix] Glenn Morrow's Cry for Help",
+          "source": "Bar/None Records"
+        },
+        {
+          "url": "https://x-img.bandcamp.com/album/freedom-in-ashes",
+          "title": "Freedom in Ashes Control Fields",
+          "source": "X-IMG"
+        },
+        {
+          "url": "https://x-img.bandcamp.com/album/la-bestia-2",
+          "title": "La Bestia La Sanguijuela",
+          "source": "X-IMG"
+        },
+        {
+          "url": "https://x-img.bandcamp.com/album/la-bestia-single",
+          "title": "La Bestia (Single) La Sanguijuela",
+          "source": "X-IMG"
+        },
+        {
+          "url": "https://eisenfell.bandcamp.com/album/hexenjagd",
+          "title": "Hexenjagd Hexen Kabinett",
+          "source": "Eisenfell"
+        },
+        {
+          "url": "https://eisenfell.bandcamp.com/album/awaiting-the-chaos",
+          "title": "Awaiting The Chaos DJ ROTER DÄMON",
+          "source": "Eisenfell"
+        },
+        {
+          "url": "https://conifmyst.bandcamp.com/album/stethacanthian-majesty",
+          "title": "Stethacanthian Majesty Devonian Dawn",
+          "source": "Coniferous Myst"
+        },
+        {
+          "url": "https://conifmyst.bandcamp.com/album/shire-songs-iv",
+          "title": "Shire Songs IV Old Toby",
+          "source": "Coniferous Myst"
+        },
+        {
+          "url": "https://drunkensailorrecords.bandcamp.com/album/2026-sampler",
+          "title": "2026 Sampler Various Artists",
+          "source": "Drunken Sailor Records"
+        },
+        {
+          "url": "https://drunkensailorrecords.bandcamp.com/album/fire-on-command-lp",
+          "title": "Fire On Command! LP SIKM",
+          "source": "Drunken Sailor Records"
+        },
+        {
+          "url": "https://kaltenacht.bandcamp.com/track/the-fall-of-desire-feat-night-in-athens?label=2685981971&tab=music",
+          "title": "The Fall Of Desire (feat. Night in Athens) KALTE NACHT",
+          "source": "COLD TRANSMISSION MUSIC"
+        },
+        {
+          "url": "https://janushoved.bandcamp.com/album/the-great-square-has-no-corners",
+          "title": "The Great Square Has No Corners Various Artists",
+          "source": "Janushoved"
+        },
+        {
+          "url": "https://audiovisualsatmosphere.bandcamp.com/album/aura-e-ambiance",
+          "title": "aura e ambiance DIAN",
+          "source": "Audio. Visuals. Atmosphere."
+        },
+        {
+          "url": "https://opaltapes.bandcamp.com/album/boolean-harvest",
+          "title": "Boolean Harvest Løt.te",
+          "source": "OPAL"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/monochrome-millenium",
+          "title": "Monochrome Millenium KLG Klergé & pty",
+          "source": "Illuminated Paths"
+        }
+      ]
     }
   ],
   "seen": [
@@ -8894,6 +9012,7 @@
     "https://ar53productions.bandcamp.com/album/painted-wreath",
     "https://ar53productions.bandcamp.com/album/the-days-truth-a-rain-of-needles-against-the-skin",
     "https://ar53productions.bandcamp.com/album/uzi",
+    "https://ara-iec.bandcamp.com/album/hohe-tannen?label=2382771602&tab=music",
     "https://archetype1994.bandcamp.com/album/the-ick?label=991258930&tab=music",
     "https://archive-label.bandcamp.com/album/alyssa-festa",
     "https://archive-label.bandcamp.com/album/arbuckle-7-28",
@@ -9037,6 +9156,7 @@
     "https://audiovisualsatmosphere.bandcamp.com/album/aluxes",
     "https://audiovisualsatmosphere.bandcamp.com/album/an-encounter",
     "https://audiovisualsatmosphere.bandcamp.com/album/au-loin-la-c-te",
+    "https://audiovisualsatmosphere.bandcamp.com/album/aura-e-ambiance",
     "https://audiovisualsatmosphere.bandcamp.com/album/beach-architecture",
     "https://audiovisualsatmosphere.bandcamp.com/album/bronzed-prescience",
     "https://audiovisualsatmosphere.bandcamp.com/album/descender",
@@ -9137,6 +9257,7 @@
     "https://avantrecords.bandcamp.com/album/when-it-rains",
     "https://avantrecords.bandcamp.com/album/why-art-thou-wroth-and-why-is-thy-countenance-fallen",
     "https://avantrecords.bandcamp.com/album/year-of-the-mask-2020-free-sampler",
+    "https://bachtndevullemoane-iec.bandcamp.com/album/verdwazing-der-dwazen?label=2382771602&tab=music",
     "https://balacade.bandcamp.com/album/echoland-lost-tapes",
     "https://balacade.bandcamp.com/album/friends-forever",
     "https://balacade.bandcamp.com/album/from-memory",
@@ -9237,6 +9358,7 @@
     "https://blitzkriegbaby.bandcamp.com/album/remixed",
     "https://blitzkriegbaby.bandcamp.com/album/war-gods",
     "https://blitzkriegbaby.bandcamp.com/track/violence",
+    "https://blodzallog-iec.bandcamp.com/album/death-of-light-and-the-flame-of-death?label=2382771602&tab=music",
     "https://blonderevolver.bandcamp.com/album/blonde-revolver-ep?label=2926322866&tab=music",
     "https://blonderevolver.bandcamp.com/album/good-girls-go-to-heaven-bad-girls-go-everywhere?label=2926322866&tab=music",
     "https://blonderevolver.bandcamp.com/track/depleted-demo?label=2926322866&tab=music",
@@ -9487,6 +9609,7 @@
     "https://by-guests.bandcamp.com/album/common-domestic-bird?label=669146131&tab=music",
     "https://calvary-iec.bandcamp.com/album/shadow-of-the-cross",
     "https://calvary-iec.bandcamp.com/album/white-ruins",
+    "https://calvaryveinslikevines-iec.bandcamp.com/album/split?label=2382771602&tab=music",
     "https://campkoala.bandcamp.com/album/demo",
     "https://campkoala.bandcamp.com/album/s-t",
     "https://campkoala.bandcamp.com/album/split-w-pepi-r-ssler",
@@ -9705,7 +9828,9 @@
     "https://conifmyst.bandcamp.com/album/knightly-servants-of-sorcery",
     "https://conifmyst.bandcamp.com/album/pride-faith",
     "https://conifmyst.bandcamp.com/album/scales-within-the-skies-of-craal",
+    "https://conifmyst.bandcamp.com/album/shire-songs-iv",
     "https://conifmyst.bandcamp.com/album/spalted-tapestry",
+    "https://conifmyst.bandcamp.com/album/stethacanthian-majesty",
     "https://conifmyst.bandcamp.com/album/summoning-dragonic-gods-of-old",
     "https://conifmyst.bandcamp.com/album/tales-of-lost-cosmic-fantasy",
     "https://conifmyst.bandcamp.com/album/tales-of-the-gleaming-evergreen",
@@ -10257,8 +10382,10 @@
     "https://dropnineteens.bandcamp.com/album/fools?label=1477173641&tab=music",
     "https://drowse.bandcamp.com/album/ash-souvenir?label=32919309&tab=music",
     "https://drunkensailorrecords.bandcamp.com/album/2025-sampler",
+    "https://drunkensailorrecords.bandcamp.com/album/2026-sampler",
     "https://drunkensailorrecords.bandcamp.com/album/at-work-lp",
     "https://drunkensailorrecords.bandcamp.com/album/dark-thoughts-lp",
+    "https://drunkensailorrecords.bandcamp.com/album/fire-on-command-lp",
     "https://drunkensailorrecords.bandcamp.com/album/four-hombres-lp",
     "https://drunkensailorrecords.bandcamp.com/album/highway-to-the-end-lp",
     "https://drunkensailorrecords.bandcamp.com/album/hot-liqs-revenge-lp",
@@ -10347,11 +10474,13 @@
     "https://echopeoplecathedral.bandcamp.com/album/e-p-i",
     "https://echopeoplecathedral.bandcamp.com/album/e-p-ii",
     "https://echopeoplecathedral.bandcamp.com/album/e-p-iii-2",
+    "https://eisenfell.bandcamp.com/album/awaiting-the-chaos",
     "https://eisenfell.bandcamp.com/album/black-magikk-playaz-demo-97",
     "https://eisenfell.bandcamp.com/album/collection-00",
     "https://eisenfell.bandcamp.com/album/die-freiheit-naht",
     "https://eisenfell.bandcamp.com/album/eisenfell-sampler-mmxxiv",
     "https://eisenfell.bandcamp.com/album/electromagnetic-blood",
+    "https://eisenfell.bandcamp.com/album/hexenjagd",
     "https://eisenfell.bandcamp.com/album/hexenteich-remastered",
     "https://eisenfell.bandcamp.com/album/mortem",
     "https://eisenfell.bandcamp.com/album/north-rhine-live-mmxxiv-session",
@@ -10411,6 +10540,8 @@
     "https://eternaldustband.bandcamp.com/album/spiritual-healers-defence-lawyers",
     "https://eternaldustband.bandcamp.com/album/spiritual-healers-defence-lawyers?label=2987736103&tab=music",
     "https://eternaldustband.bandcamp.com/track/garden-of-ecstasy-eternal-dusk-r3m1x",
+    "https://evilwarriors-iec.bandcamp.com/album/expressions-of-endless-dreams?label=2382771602&tab=music",
+    "https://evilwarriors-iec.bandcamp.com/album/s-t?label=2382771602&tab=music",
     "https://evinspragg.bandcamp.com/album/the-neo-forms-of-soliloquy?label=3399399873&tab=music",
     "https://evokenofficial.bandcamp.com/album/mendacium?label=1058594804&tab=music",
     "https://exek.bandcamp.com/album/good-thing-they-ripped-up-the-carpet?label=2987736103&tab=music",
@@ -10473,6 +10604,7 @@
     "https://fieldmouse.bandcamp.com/track/helicopter",
     "https://fieldmouse.bandcamp.com/track/tomorrow-is-yesterday",
     "https://fieldmouse.bandcamp.com/track/winning-emily-haines-the-soft-skeleton-cover",
+    "https://fieldsofagony-iec.bandcamp.com/album/s-t?label=2382771602&tab=music",
     "https://final1.bandcamp.com/album/it-comes-to-us-all?label=1750868732&tab=music",
     "https://finalhouse.bandcamp.com/album/fortune-selector?label=1242547412&tab=music",
     "https://finalhouse.bandcamp.com/album/you-re-always-on?label=1242547412&tab=music",
@@ -10676,6 +10808,7 @@
     "https://ginnels.bandcamp.com/album/mountbatten-class",
     "https://ginoandthegoons.bandcamp.com/album/gino-and-the-goons-gino-and-the-goons-lp?label=1926405499&tab=music",
     "https://glennmorrowscryforhelp.bandcamp.com/album/our-final-album-vol-1?label=1917360182&tab=music",
+    "https://glennmorrowscryforhelp.bandcamp.com/album/sweater-weather-chris-stamey-mix?label=1917360182&tab=music",
     "https://glitterfast.bandcamp.com/album/glitterfast-s-t-ep?label=1926405499&tab=music",
     "https://gnarwolves.bandcamp.com/album/adolescence",
     "https://gnarwolves.bandcamp.com/album/cru",
@@ -10810,8 +10943,11 @@
     "https://gulablend.bandcamp.com/track/s-ja?label=1619499676&tab=music",
     "https://guttersnipe.bandcamp.com/album/extinction-burst?label=1916130586&tab=music",
     "https://gutvoid.bandcamp.com/album/liminal-shrines?label=1058594804&tab=music",
+    "https://gvozdenanychta-iec.bandcamp.com/album/obscure-convoy?label=2382771602&tab=music",
+    "https://gvozdenanychta-iec.bandcamp.com/album/tuxedo-bay?label=2382771602&tab=music",
     "https://gyrate.bandcamp.com/album/negative-excess?label=3339347384&tab=music",
     "https://h5zel.bandcamp.com/album/ha-zel?label=3767885783&tab=music",
+    "https://hailconjurer-iec.bandcamp.com/album/abyss-ekstasis?label=2382771602&tab=music",
     "https://hakobune.bandcamp.com/album/november-light",
     "https://hammokband.bandcamp.com/album/when-does-this-place-become-our-scene?label=3074265780&tab=music",
     "https://hankwoodandthehammerheads.bandcamp.com/album/go-home",
@@ -10942,6 +11078,7 @@
     "https://hospitalproductions.bandcamp.com/album/militarised-bakuhatsu-orgasm",
     "https://hospitalproductions.bandcamp.com/album/the-cult-of-the-knife",
     "https://howtodresswellmusic.bandcamp.com/track/the-only-true-joy-on-earth-nick-le-n-true-joy-4am-mix?label=3074265780&tab=music",
+    "https://hssligopresija-iec.bandcamp.com/album/kali-yuga-aural-terror?label=2382771602&tab=music",
     "https://htrk.bandcamp.com/album/at-cafe-oto",
     "https://htrk.bandcamp.com/album/death-is-a-dream",
     "https://htrk.bandcamp.com/album/drama",
@@ -10994,6 +11131,7 @@
     "https://illuminatedpaths.bandcamp.com/album/k2-18b",
     "https://illuminatedpaths.bandcamp.com/album/killed-the-image-the-light-went-out-ep",
     "https://illuminatedpaths.bandcamp.com/album/laboratory-extracts",
+    "https://illuminatedpaths.bandcamp.com/album/monochrome-millenium",
     "https://illuminatedpaths.bandcamp.com/album/new-world-and-walking-zone-distant-planet-ep",
     "https://illuminatedpaths.bandcamp.com/album/prison",
     "https://illuminatedpaths.bandcamp.com/album/promised-land",
@@ -11116,6 +11254,7 @@
     "https://janushoved.bandcamp.com/album/sm-natlige-h-ndelser-f-rste-del",
     "https://janushoved.bandcamp.com/album/the-capricorn-collection-pt-1",
     "https://janushoved.bandcamp.com/album/the-capricorn-collection-pt-2",
+    "https://janushoved.bandcamp.com/album/the-great-square-has-no-corners",
     "https://janushoved.bandcamp.com/album/to-kroppe-af-samme-knogle-samme-s-d-samme-hjerte",
     "https://janushoved.bandcamp.com/album/tvillingeseglet",
     "https://janushoved.bandcamp.com/album/wind-dancer",
@@ -11157,6 +11296,7 @@
     "https://kaldara.bandcamp.com/album/snowy-fur-rutted",
     "https://kaldara.bandcamp.com/track/dead-rat",
     "https://kaldara.bandcamp.com/track/over-and-done",
+    "https://kaltenacht.bandcamp.com/track/the-fall-of-desire-feat-night-in-athens?label=2685981971&tab=music",
     "https://kamildossar-poshisolation.bandcamp.com/album/eminent-availability-obscura-expulsion-of-the-triumphant-beast-anima?label=263068548&tab=music",
     "https://kamildossar-poshisolation.bandcamp.com/album/third-installment-silk-examples?label=263068548&tab=music",
     "https://kamildossar-poshisolation.bandcamp.com/album/wing-attachment?label=263068548&tab=music",
@@ -11872,6 +12012,7 @@
     "https://nihilisticorbslabel.bandcamp.com/album/repairs-high-rise-horizon-pleasure-principle-7",
     "https://nihilisticorbslabel.bandcamp.com/album/sky-needle-acid-perm-cassingle",
     "https://nihilisticorbslabel.bandcamp.com/album/white-hex-heat-lp",
+    "https://niht-iec.bandcamp.com/album/nyx?label=2382771602&tab=music",
     "https://nikcolkvoid.bandcamp.com/album/full-on?label=1750868732&tab=music",
     "https://nikitaprokopiev.bandcamp.com/album/-",
     "https://nikitaprokopiev.bandcamp.com/album/--2",
@@ -11980,6 +12121,7 @@
     "https://nouvellegaze.bandcamp.com/album/the-moon-is-beautiful",
     "https://nouvellegaze.bandcamp.com/album/world-free-of-pain-concrete-perfect",
     "https://obsidiantongue.bandcamp.com/album/axis-of-wonder-and-wrath-ep?label=1058594804&tab=music",
+    "https://obsoleteman-iec.bandcamp.com/album/embittered-detaching-and-stuck?label=2382771602&tab=music",
     "https://ohmadonna.bandcamp.com/track/faith?label=2685981971&tab=music",
     "https://ohmadonna.bandcamp.com/track/obsession-nouvelle?label=2685981971&tab=music",
     "https://ohohecstasy.bandcamp.com/album/8trk",
@@ -12036,6 +12178,7 @@
     "https://oonlyfaces.bandcamp.com/album/run-to-the-fountain?label=1153901306&tab=music",
     "https://opaltapes.bandcamp.com/album/7-modes-for-a-revolution",
     "https://opaltapes.bandcamp.com/album/basic-inventory",
+    "https://opaltapes.bandcamp.com/album/boolean-harvest",
     "https://opaltapes.bandcamp.com/album/emanations",
     "https://opaltapes.bandcamp.com/album/hell-is-for-others",
     "https://opaltapes.bandcamp.com/album/how-to-remix-the-radiance-of-revelations",
@@ -12095,6 +12238,7 @@
     "https://origamisound.bandcamp.com/album/mercy-2?label=2319455359&tab=music",
     "https://origamisound.bandcamp.com/album/pleasure-disorder?label=2319455359&tab=music",
     "https://origamisound.bandcamp.com/album/two-headed-beast?label=2319455359&tab=music",
+    "https://otras-iec.bandcamp.com/album/na-kr-dlach-morovida?label=2382771602&tab=music",
     "https://oubliettemusic.bandcamp.com/album/all-songs?label=216569091&tab=music",
     "https://ozean.bandcamp.com/album/ozean",
     "https://ozziehair.bandcamp.com/album/madhouse-2?label=2987736103&tab=music",
@@ -13225,6 +13369,7 @@
     "https://tomatenplatten.bandcamp.com/track/just-teen-vers-1",
     "https://tomjamesscott.bandcamp.com/album/nightshade?label=1750868732&tab=music",
     "https://tonerca.bandcamp.com/album/dynasty-house?label=3437324721&tab=music",
+    "https://toorvond-iec.bandcamp.com/album/horizon?label=2382771602&tab=music",
     "https://torturelove.bandcamp.com/album/be-my-lover",
     "https://torturelove.bandcamp.com/album/neon-stain",
     "https://torturelove.bandcamp.com/album/no-light",
@@ -13403,6 +13548,7 @@
     "https://tryphonproductions.bandcamp.com/album/suivre-la-lumi-re",
     "https://trysteromusic.bandcamp.com/album/humming-fuzz?label=991258930&tab=music",
     "https://trysteromusic.bandcamp.com/album/sfumare-e-vedere?label=991258930&tab=music",
+    "https://tschechenschweine-iec.bandcamp.com/album/bahratal-otras-chevallier-skrog-pakoste?label=2382771602&tab=music",
     "https://tubealloys.bandcamp.com/album/computer-love-again?label=3339347384&tab=music",
     "https://tubealloys.bandcamp.com/album/evil-angels?label=3339347384&tab=music",
     "https://tubealloys.bandcamp.com/album/live-from-death-row?label=3339347384&tab=music",
@@ -13669,10 +13815,13 @@
     "https://x-img.bandcamp.com/album/bautismo-de-fuego",
     "https://x-img.bandcamp.com/album/cold-hearts",
     "https://x-img.bandcamp.com/album/dysfunctionalism-2",
+    "https://x-img.bandcamp.com/album/freedom-in-ashes",
     "https://x-img.bandcamp.com/album/friction-code",
     "https://x-img.bandcamp.com/album/god-divorces",
     "https://x-img.bandcamp.com/album/injektion-site",
     "https://x-img.bandcamp.com/album/la-bestia",
+    "https://x-img.bandcamp.com/album/la-bestia-2",
+    "https://x-img.bandcamp.com/album/la-bestia-single",
     "https://x-img.bandcamp.com/album/midnight-zone",
     "https://x-img.bandcamp.com/album/netherworld-glow",
     "https://x-img.bandcamp.com/album/rules-of-engagement",
@@ -13726,6 +13875,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-12-04T07:09:35.478044+00:00",
+  "last_checked": "2026-12-05T15:38:41.060265+00:00",
   "failed_catalogues": []
 }
