@@ -2286,6 +2286,7 @@
         "https://ambassade.bandcamp.com/album/manrira?label=3899432707&tab=music",
         "https://armor1.bandcamp.com/album/love-chaos?label=3899432707&tab=music",
         "https://boundbyendogamy.bandcamp.com/album/steamy-highways-have-no-end?label=3899432707&tab=music",
+        "https://facetstrax.bandcamp.com/album/tension?label=3899432707&tab=music",
         "https://pinkman.bandcamp.com/album/built-to-thrill",
         "https://pinkman.bandcamp.com/album/chino-oddity-remixes-l-f-t-olivia-charlie-marco-segato",
         "https://pinkman.bandcamp.com/album/convictions-that-stick",
@@ -3497,7 +3498,10 @@
         "https://slovenly.bandcamp.com/album/puppy-and-the-hand-jobs-i-dont-care-about-anything-ep",
         "https://slovenly.bandcamp.com/album/sick-thoughts-another-piece-of-plastic",
         "https://slovenly.bandcamp.com/album/sick-thoughts-born-to-blitzkrieg",
+        "https://slovenly.bandcamp.com/album/thee-headcoats-im-not-billie-eilish-c-w-i-been-shot-down",
+        "https://slovenly.bandcamp.com/album/thee-headcoats-sect-high-and-lonesome-c-w-kansas-city",
         "https://twentyonechildren.bandcamp.com/album/after-the-storm?label=1926405499&tab=music",
+        "https://twentyonechildren.bandcamp.com/album/twenty-one-children-cnr-knife-bullet-warriors-ep?label=1926405499&tab=music",
         "https://twentyonechildren.bandcamp.com/album/twenty-one-children-s-t-ep?label=1926405499&tab=music"
       ]
     },
@@ -4027,6 +4031,7 @@
         "https://knifevision.bandcamp.com/album/demo-1-offer-til-den-urgamle",
         "https://knifevision.bandcamp.com/album/eru-il-vatar",
         "https://knifevision.bandcamp.com/album/into-the-cobwebs-of-abysmal-torment",
+        "https://knifevision.bandcamp.com/album/k-kailimoku",
         "https://knifevision.bandcamp.com/album/lordsil",
         "https://knifevision.bandcamp.com/album/nightcurse",
         "https://knifevision.bandcamp.com/album/puukohol-soil",
@@ -4741,6 +4746,7 @@
         "https://g6d6p6.bandcamp.com/album/cross-off-matthew?label=3305573312&tab=music",
         "https://grahamhunt.bandcamp.com/album/american-pyramid?label=3305573312&tab=music",
         "https://horsejumperoflove.bandcamp.com/album/horse-jumper-of-love-10-year-anniversary-edition?label=3305573312&tab=music",
+        "https://modernbaseballpa.bandcamp.com/album/holy-ghost-10-year-anniversary-edition?label=3305573312&tab=music",
         "https://narrowheadtx.bandcamp.com/album/wheel?label=3305573312&tab=music",
         "https://onestepcloserxxx.bandcamp.com/album/zero?label=3305573312&tab=music",
         "https://portrayalofguilt.bandcamp.com/album/beginning-of-the-end?label=3305573312&tab=music",
@@ -6361,12 +6367,14 @@
         "https://lordsofacidofficial.bandcamp.com/album/mundo-bizarro?label=3261176365&tab=music",
         "https://magic-wands.bandcamp.com/album/diamond-rain?label=3261176365&tab=music",
         "https://magic-wands.bandcamp.com/album/guardians?label=3261176365&tab=music",
+        "https://magic-wands.bandcamp.com/album/love-my-way?label=3261176365&tab=music",
         "https://marikattman.bandcamp.com/album/its-in-the-losing-you?label=3261176365&tab=music",
         "https://massminor.bandcamp.com/album/always-honesty?label=3261176365&tab=music",
         "https://massminor.bandcamp.com/album/get-up?label=3261176365&tab=music",
         "https://metropolisrecords.bandcamp.com/album/calm-within-the-storm",
         "https://pigindustries.bandcamp.com/album/dirt-box?label=3261176365&tab=music",
         "https://rotersand.bandcamp.com/album/merging-oceans-train?label=3261176365&tab=music",
+        "https://rotersand.bandcamp.com/album/private-firmament-lifelight?label=3261176365&tab=music",
         "https://sourtongue.bandcamp.com/album/company-karaoke-party?label=3261176365&tab=music",
         "https://thencomessilence.bandcamp.com/album/requiem-ballroom?label=3261176365&tab=music"
       ]
@@ -6519,6 +6527,7 @@
         "https://illuminatedpaths.bandcamp.com/album/resident-strangers",
         "https://illuminatedpaths.bandcamp.com/album/sci-fi-cues-vol-3-vol-4",
         "https://illuminatedpaths.bandcamp.com/album/split-c20",
+        "https://illuminatedpaths.bandcamp.com/album/wish-ll",
         "https://illuminatedpaths.bandcamp.com/track/powd-h-er-beats-8min-33-43"
       ]
     },
@@ -8881,6 +8890,57 @@
           "source": "Felte Records"
         }
       ]
+    },
+    {
+      "day": "2026-12-09",
+      "pubDate": "Wed, 09 Dec 2026 20:59:08 GMT",
+      "releases": [
+        {
+          "url": "https://facetstrax.bandcamp.com/album/tension?label=3899432707&tab=music",
+          "title": "Tension Facets",
+          "source": "Pinkman"
+        },
+        {
+          "url": "https://slovenly.bandcamp.com/album/thee-headcoats-im-not-billie-eilish-c-w-i-been-shot-down",
+          "title": "THEE HEADCOATS \"I'm Not Billie Eilish\" c/w \"I Been Shot Down\" THEE HEADCOATS",
+          "source": "Slovenly Recordings"
+        },
+        {
+          "url": "https://slovenly.bandcamp.com/album/thee-headcoats-sect-high-and-lonesome-c-w-kansas-city",
+          "title": "THEE HEADCOATS SECT \"High and Lonesome\" c/w \"Kansas City\" THEE HEADCOATS SECT",
+          "source": "Slovenly Recordings"
+        },
+        {
+          "url": "https://twentyonechildren.bandcamp.com/album/twenty-one-children-cnr-knife-bullet-warriors-ep?label=1926405499&tab=music",
+          "title": "TWENTY ONE CHILDREN \"CNR Knife & Bullet / Warriors\" EP Twenty One Children",
+          "source": "Slovenly Recordings"
+        },
+        {
+          "url": "https://knifevision.bandcamp.com/album/k-kailimoku",
+          "title": "Kūka'ilimoku KŪKA’ILIMOKU",
+          "source": "KNIFE VISION"
+        },
+        {
+          "url": "https://modernbaseballpa.bandcamp.com/album/holy-ghost-10-year-anniversary-edition?label=3305573312&tab=music",
+          "title": "Holy Ghost (10 Year Anniversary Edition) Modern Baseball",
+          "source": "Run For Cover Records"
+        },
+        {
+          "url": "https://magic-wands.bandcamp.com/album/love-my-way?label=3261176365&tab=music",
+          "title": "Love My Way Magic Wands feat. John Ashton",
+          "source": "Metropolis Records"
+        },
+        {
+          "url": "https://rotersand.bandcamp.com/album/private-firmament-lifelight?label=3261176365&tab=music",
+          "title": "Private Firmament / Lifelight Rotersand",
+          "source": "Metropolis Records"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/wish-ll",
+          "title": "WISHÆLL BILLY BOGUS",
+          "source": "Illuminated Paths"
+        }
+      ]
     }
   ],
   "seen": [
@@ -10580,6 +10640,7 @@
     "https://eychengeyst.bandcamp.com/album/sch-pfertraum",
     "https://eye-exposito.bandcamp.com/album/sabine-2026-remastered-repress?label=991258930&tab=music",
     "https://fabiolasiegfried.bandcamp.com/album/immortal?label=3271309192&tab=music",
+    "https://facetstrax.bandcamp.com/album/tension?label=3899432707&tab=music",
     "https://fakethias.bandcamp.com/album/afterimage",
     "https://fakethias.bandcamp.com/album/attune",
     "https://fakethias.bandcamp.com/album/core-echo",
@@ -11169,6 +11230,7 @@
     "https://illuminatedpaths.bandcamp.com/album/resident-strangers",
     "https://illuminatedpaths.bandcamp.com/album/sci-fi-cues-vol-3-vol-4",
     "https://illuminatedpaths.bandcamp.com/album/split-c20",
+    "https://illuminatedpaths.bandcamp.com/album/wish-ll",
     "https://illuminatedpaths.bandcamp.com/track/powd-h-er-beats-8min-33-43",
     "https://imperialleatherband.bandcamp.com/album/imperial-leather-2?label=2926322866&tab=music",
     "https://inalonelyplace.bandcamp.com/album/diverse",
@@ -11375,6 +11437,7 @@
     "https://knifevision.bandcamp.com/album/demo-1-offer-til-den-urgamle",
     "https://knifevision.bandcamp.com/album/eru-il-vatar",
     "https://knifevision.bandcamp.com/album/into-the-cobwebs-of-abysmal-torment",
+    "https://knifevision.bandcamp.com/album/k-kailimoku",
     "https://knifevision.bandcamp.com/album/lordsil",
     "https://knifevision.bandcamp.com/album/nightcurse",
     "https://knifevision.bandcamp.com/album/puukohol-soil",
@@ -11599,6 +11662,7 @@
     "https://m-o-o-n.bandcamp.com/track/waste-away",
     "https://magic-wands.bandcamp.com/album/diamond-rain?label=3261176365&tab=music",
     "https://magic-wands.bandcamp.com/album/guardians?label=3261176365&tab=music",
+    "https://magic-wands.bandcamp.com/album/love-my-way?label=3261176365&tab=music",
     "https://makthaverskan.bandcamp.com/album/demands-onkel",
     "https://makthaverskan.bandcamp.com/album/f-r-allting",
     "https://makthaverskan.bandcamp.com/album/glass-and-bones",
@@ -11849,6 +11913,7 @@
     "https://modemoderne.bandcamp.com/album/occult-delight",
     "https://modemoderne.bandcamp.com/album/real-goths-undiscovered-country-7",
     "https://modemoderne.bandcamp.com/album/strange-bruises",
+    "https://modernbaseballpa.bandcamp.com/album/holy-ghost-10-year-anniversary-edition?label=3305573312&tab=music",
     "https://moepages.bandcamp.com/album/juxtaposition-ii-blitzopposition?label=3656309700&tab=music",
     "https://mollynilsson.bandcamp.com/album/amateur",
     "https://mollynilsson.bandcamp.com/album/amateur?label=1916130586&tab=music",
@@ -12703,6 +12768,7 @@
     "https://rosemcdowallandsorrow.bandcamp.com/album/sleep-now-forever-2?label=1916130586&tab=music",
     "https://rosenandspyddet-poshisolation.bandcamp.com/album/memoria",
     "https://rotersand.bandcamp.com/album/merging-oceans-train?label=3261176365&tab=music",
+    "https://rotersand.bandcamp.com/album/private-firmament-lifelight?label=3261176365&tab=music",
     "https://rotgutgod.bandcamp.com/album/hope-for-higher-heaven",
     "https://royalheadache.bandcamp.com/album/7-ep",
     "https://royalheadache.bandcamp.com/album/high",
@@ -12971,6 +13037,8 @@
     "https://slovenly.bandcamp.com/album/puppy-and-the-hand-jobs-i-dont-care-about-anything-ep",
     "https://slovenly.bandcamp.com/album/sick-thoughts-another-piece-of-plastic",
     "https://slovenly.bandcamp.com/album/sick-thoughts-born-to-blitzkrieg",
+    "https://slovenly.bandcamp.com/album/thee-headcoats-im-not-billie-eilish-c-w-i-been-shot-down",
+    "https://slovenly.bandcamp.com/album/thee-headcoats-sect-high-and-lonesome-c-w-kansas-city",
     "https://slowbloomer.bandcamp.com/album/gravel-between-teeth",
     "https://slowbloomer.bandcamp.com/album/nudity",
     "https://smokingroom-label.bandcamp.com/album/a-day-that-feels-like-nothing-at-all",
@@ -13609,6 +13677,7 @@
     "https://tutamen.bandcamp.com/album/voittovaara-ep",
     "https://tutamen.bandcamp.com/album/vulnerable-ep",
     "https://twentyonechildren.bandcamp.com/album/after-the-storm?label=1926405499&tab=music",
+    "https://twentyonechildren.bandcamp.com/album/twenty-one-children-cnr-knife-bullet-warriors-ep?label=1926405499&tab=music",
     "https://twentyonechildren.bandcamp.com/album/twenty-one-children-s-t-ep?label=1926405499&tab=music",
     "https://uaar.bandcamp.com/album/galger-og-brann?label=2244806283&tab=music",
     "https://uboa.bandcamp.com/album/every-reactor-four-a-friend-live-at-roadburn-2024?label=32919309&tab=music",
@@ -13909,6 +13978,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-12-08T18:27:10.239876+00:00",
+  "last_checked": "2026-12-09T20:59:08.383845+00:00",
   "failed_catalogues": []
 }
