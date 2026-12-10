@@ -4134,6 +4134,7 @@
         "https://lentefantasma.bandcamp.com/album/night-shift",
         "https://lentefantasma.bandcamp.com/album/nite-owls-reading-stratus-clouds",
         "https://lentefantasma.bandcamp.com/album/pillars",
+        "https://lentefantasma.bandcamp.com/album/places-2",
         "https://lentefantasma.bandcamp.com/album/telling-the-bones",
         "https://lentefantasma.bandcamp.com/album/the-hierarchy-of-being",
         "https://lentefantasma.bandcamp.com/album/the-ideology-of-pessimism",
@@ -6357,12 +6358,14 @@
         "https://assemblage23.bandcamp.com/album/believe-inhalt-remix?label=3261176365&tab=music",
         "https://clanofxymox.bandcamp.com/album/broken-heart-fire?label=3261176365&tab=music",
         "https://damagecontrol5.bandcamp.com/album/blackout?label=3261176365&tab=music",
+        "https://damagecontrol5.bandcamp.com/album/rapture?label=3261176365&tab=music",
         "https://damagecontrol5.bandcamp.com/album/red-lines?label=3261176365&tab=music",
         "https://delerium-official.bandcamp.com/album/exaudire?label=3261176365&tab=music",
         "https://delerium-official.bandcamp.com/album/into-the-light?label=3261176365&tab=music",
         "https://dismantled.bandcamp.com/album/endless?label=3261176365&tab=music",
         "https://dismantled.bandcamp.com/album/zero?label=3261176365&tab=music",
         "https://kmfdm.bandcamp.com/album/enemy-inhalt-geld-88-remix?label=3261176365&tab=music",
+        "https://kmfdm.bandcamp.com/album/symbols-30th-anniversary-edition?label=3261176365&tab=music",
         "https://legendarypinkdots1.bandcamp.com/album/the-brown-acid-caveat-2?label=3261176365&tab=music",
         "https://lordsofacidofficial.bandcamp.com/album/mundo-bizarro?label=3261176365&tab=music",
         "https://magic-wands.bandcamp.com/album/diamond-rain?label=3261176365&tab=music",
@@ -6511,6 +6514,7 @@
         "https://illuminatedpaths.bandcamp.com/album/ch-srfr-x-i-from-the-finite-and-prior-cassette-version",
         "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
         "https://illuminatedpaths.bandcamp.com/album/d3adw31ght",
+        "https://illuminatedpaths.bandcamp.com/album/d3adw3ight",
         "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
         "https://illuminatedpaths.bandcamp.com/album/double-live",
         "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
@@ -8941,6 +8945,32 @@
           "source": "Illuminated Paths"
         }
       ]
+    },
+    {
+      "day": "2026-12-10",
+      "pubDate": "Thu, 10 Dec 2026 22:44:32 GMT",
+      "releases": [
+        {
+          "url": "https://lentefantasma.bandcamp.com/album/places-2",
+          "title": "Places Idaho",
+          "source": "Lente Fantasma"
+        },
+        {
+          "url": "https://kmfdm.bandcamp.com/album/symbols-30th-anniversary-edition?label=3261176365&tab=music",
+          "title": "SYMBOLS (30th Anniversary Edition) KMFDM",
+          "source": "Metropolis Records"
+        },
+        {
+          "url": "https://damagecontrol5.bandcamp.com/album/rapture?label=3261176365&tab=music",
+          "title": "Rapture Damage Control X Unit:187",
+          "source": "Metropolis Records"
+        },
+        {
+          "url": "https://illuminatedpaths.bandcamp.com/album/d3adw3ight",
+          "title": "d3adw3ight ros3fromth3d3ad",
+          "source": "Illuminated Paths"
+        }
+      ]
     }
   ],
   "seen": [
@@ -10085,6 +10115,7 @@
     "https://cutraterecords.bandcamp.com/album/scraper-s-t-lp",
     "https://cutraterecords.bandcamp.com/album/vial-s-t-ep",
     "https://damagecontrol5.bandcamp.com/album/blackout?label=3261176365&tab=music",
+    "https://damagecontrol5.bandcamp.com/album/rapture?label=3261176365&tab=music",
     "https://damagecontrol5.bandcamp.com/album/red-lines?label=3261176365&tab=music",
     "https://damcase.bandcamp.com/album/pi03-03?label=1730820773&tab=music",
     "https://dancefountain.bandcamp.com/album/im-watching?label=1096119241&tab=music",
@@ -11214,6 +11245,7 @@
     "https://illuminatedpaths.bandcamp.com/album/ch-srfr-x-i-from-the-finite-and-prior-cassette-version",
     "https://illuminatedpaths.bandcamp.com/album/cuntheads-cocktails",
     "https://illuminatedpaths.bandcamp.com/album/d3adw31ght",
+    "https://illuminatedpaths.bandcamp.com/album/d3adw3ight",
     "https://illuminatedpaths.bandcamp.com/album/digital-narcotic",
     "https://illuminatedpaths.bandcamp.com/album/double-live",
     "https://illuminatedpaths.bandcamp.com/album/exodus-a-vaportrap-odyssey-cassette-version",
@@ -11430,6 +11462,7 @@
     "https://klaralewis.bandcamp.com/album/full-on?label=1750868732&tab=music",
     "https://klasbas.bandcamp.com/album/aktiebolaget-klas-bas-lp?label=1619499676&tab=music",
     "https://kmfdm.bandcamp.com/album/enemy-inhalt-geld-88-remix?label=3261176365&tab=music",
+    "https://kmfdm.bandcamp.com/album/symbols-30th-anniversary-edition?label=3261176365&tab=music",
     "https://knekelhuis.bandcamp.com/album/turn-on-arabic-radio-oscura",
     "https://knifevision.bandcamp.com/album/a-labyrinth-of-fallen-towers",
     "https://knifevision.bandcamp.com/album/arnor-pagan-moon",
@@ -11531,6 +11564,7 @@
     "https://lentefantasma.bandcamp.com/album/night-shift",
     "https://lentefantasma.bandcamp.com/album/nite-owls-reading-stratus-clouds",
     "https://lentefantasma.bandcamp.com/album/pillars",
+    "https://lentefantasma.bandcamp.com/album/places-2",
     "https://lentefantasma.bandcamp.com/album/telling-the-bones",
     "https://lentefantasma.bandcamp.com/album/the-hierarchy-of-being",
     "https://lentefantasma.bandcamp.com/album/the-ideology-of-pessimism",
@@ -13978,6 +14012,6 @@
     "https://youbetband.bandcamp.com/track/deny?label=798904330&tab=music",
     "https://zaumne.bandcamp.com/album/only-good-dreams-for-me?label=1845603793&tab=music"
   ],
-  "last_checked": "2026-12-09T20:59:08.383845+00:00",
+  "last_checked": "2026-12-10T22:44:32.940405+00:00",
   "failed_catalogues": []
 }
